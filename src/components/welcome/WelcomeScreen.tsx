@@ -29,7 +29,7 @@ export function WelcomeScreen() {
               <rect x="10" y="25.5" width="28" height="5" rx="2.5" fill="white" />
               <rect x="10" y="37" width="36" height="5" rx="2.5" fill="white" />
               <circle cx="40" cy="39.5" r="4.5" fill="white" />
-              <circle cx="40" cy="39.5" r="2" fill="#bc000a" />
+              <circle cx="40" cy="39.5" r="2" fill="var(--primary)" />
             </svg>
           </div>
 

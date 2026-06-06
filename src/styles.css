@@ -44,19 +44,19 @@
   --surface-variant: #e2e2e2;
   --surface-charcoal: #121212;
   --on-surface: #1a1c1c;
-  --on-surface-variant: #5d3f3b;
-  --primary: #bc000a;
+  --on-surface-variant: #334155;
+  --primary: #2563eb;
   --on-primary: #ffffff;
-  --primary-container: #e2241f;
-  --primary-fixed-dim: #ffb4aa;
+  --primary-container: #1d4ed8;
+  --primary-fixed-dim: #93c5fd;
   --secondary: #5f5e5e;
   --on-secondary: #ffffff;
   --tertiary: #5b5c60;
   --on-tertiary: #ffffff;
   --status-critical: #ff3b30;
   --text-muted: #666666;
-  --outline: #926f6a;
-  --outline-variant: #e7bdb7;
+  --outline: #475569;
+  --outline-variant: #cbd5e1;
   --background: #f9f9f9;
   --foreground: #1a1c1c;
 }
